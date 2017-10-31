@@ -1,1 +1,9 @@
-Welcome to the Intercom wiki!
+# Welcome to the Intercom wiki!
+
+Here we described everything there is to know about our project!
+
+## Temporary version of our Android App
+
+![](https://github.com/Rapeize/Intercom/blob/master/documentation/temporaryAppButtons.png)
+
+![](https://github.com/Rapeize/Intercom/blob/master/documentation/temporaryAppButtonAnswer.png)
