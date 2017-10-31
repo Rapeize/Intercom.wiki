@@ -1,4 +1,4 @@
-* [Home](https://github.com/Rapeize/Intercom/wiki)
+## * [Home](https://github.com/Rapeize/Intercom/wiki)
 
 ## Documentation
 
