@@ -9,4 +9,3 @@
 * Try to update one user that don't exist with an id that one existing user contains in his id
 * Delete first, middle and last user successfully
 * Try to delete one user that don't exist with an id that one existing user contains in his id
-* Try to read deleted users to confirm they were deleted
