@@ -1,6 +1,5 @@
 ### Control Interface Test Plan:
 
-* Create the database
 * Try to instantiate one user with wrong inputs in ID, beginWeekDay, endWeekDay, beginTime, endTime, one at a time
 * Create 4 users successfully
 * Try to create one user that already exists
